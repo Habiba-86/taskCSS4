@@ -1,0 +1,219 @@
+body{
+    margin: 0;
+    padding-top: 15px;
+    
+}
+header{
+    display: flex;
+    background-color:  #2c4977 ;
+   position:fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    z-index: 1000;
+    color: white ;
+
+}
+ #logo{
+    font-size: 25px;
+  font-weight: 900;
+  margin-left: 0;
+}
+nav ul {
+  display:flex;
+  justify-content: flex-end; 
+  align-items: center;
+  margin: 0;
+ padding: 0; 
+ list-style: none;
+ gap: 30px; 
+ margin-right: 100px;
+ 
+}
+ nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 20px;
+}
+li a:hover{
+ color:#a0acb8 ;
+}
+ #home{
+    background-image: url(./photohome.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width:auto ;
+    height: 600px;
+    font-family: 'Courier New', Courier, monospace;
+    color: white ;
+
+
+}
+h1{
+    padding-top: 200px;
+    font-size: 40px;
+    padding-bottom: 10px;
+}
+h1,p{
+    display: flex;
+    justify-content: center;
+    font-weight: 900;
+}
+p{
+ font-size: 20px;   
+
+}
+h2{
+    color: #2c4977 ;
+    font-size: 28px;
+    text-align: center;
+    margin: 40px 0 0 0;
+}
+.par2{ 
+    color: rgba(21, 21, 21,0.5);
+font-size: 16px;
+margin: 0%;
+margin-top: 10px;
+}
+#flexbox{
+    display: flex;
+    justify-content: center;
+    align-items: center;  gap: 20px;
+}
+.card, .card2{
+    width: 300px;
+    border-color: black;
+    display: block;
+    gap: 50px;
+    height: 200px;
+    justify-content: center;
+  border: 1px solid rgba(0, 0, 0,0.1);
+  box-shadow: 5px 5px rgba(0, 0, 0,0.2);
+  margin-top: 50px;
+  border-radius: 10px;
+}
+.card2{
+    margin-top: 10px;
+}
+
+ i.fa-solid {
+
+color: #2c4977 ;
+font-size: 30px;
+padding: 10px;
+display: flex;
+justify-content: center;
+align-items: center;
+margin:  20px  0px 0px 115px ;
+border: 5px solid #2c4977;
+border-radius: 50%;
+}
+i.fa-solid:hover{
+background-color:#2c4977 ;
+color: white;
+cursor:pointer ;
+border-color: #bdb6b6;
+}
+.par3{
+    margin: 10px;
+    margin-left: 10px;
+}
+.par3, .par4{
+    color: #2c4977 ;
+    padding-right: 10px;
+}
+.par4{
+    font-size: 14px;
+    color: rgba(0, 0, 0,0.3);
+   margin: 0px 0px 0px 20px;
+   padding-bottom: 10px;
+}
+#portfolio p {
+  color: #827f7f;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.cardPortfolio h3 {
+  margin: 10px 0;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      color: #2c4977 ;
+      padding-left: 7px;
+
+}
+.textcard {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.cardPortfolio .para {
+  color: #888;
+  text-align: left;
+  font-size: medium;
+  padding-left: 7px;
+}
+#portfolio {
+  padding: 40px 80px;
+  background: #fff;
+}
+#portfolio .cardPortfolio {
+  display: inline-block;
+  width: 300px;
+  margin: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+#portfolio .cardPortfolio .image {
+  width: 100%;
+  height: 200px;  
+  overflow: hidden;
+}
+
+#portfolio .cardPortfolio img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease;
+  display: block;
+  
+}
+
+#portfolio .cardPortfolio:hover img {
+  transform: scale(1.1); 
+}
+
+
+#portfolio .plus {
+  cursor: pointer;
+  color: #007BFF;
+  text-align: right;
+  border: 2px solid #007BFF;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  padding: 2px;
+  font-size: 18px;
+   
+
+
+}
+#portfolio .para .webdesign{
+    color: #4da6ff;
+}
+
+footer{
+    background-color: #2c4977 ;
+    text-align: center;
+    padding: 5px;   
+    color: white;
+     font-weight: normal;
+}
+footer .boldWord {
+  font-weight: bold;   
+}
